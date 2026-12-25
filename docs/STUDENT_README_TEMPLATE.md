@@ -7,7 +7,7 @@
 g
 ## Open the notebook
 
-[Open in Colab](https://colab.research.google.com/github/YOUR_USERNAME/cs453-ai-project/blob/master/project.ipynb)
+[Open in Colab](https://colab.research.google.com/github/mahdi20ssh/09215006/blob/master/project.ipynb)
 
 Replace YOUR_USERNAME and any different repo/branch. Private repositories require authorized access; this link does not make the project public.
 
