@@ -13,7 +13,7 @@ Replace YOUR_USERNAME and any different repo/branch. Private repositories requir
 
 ## Task and scope
 
-[What the agent observes, does and achieves. Include the service action and scope limits.]
+The Campus Delivery Agent starts at the Mailroom (`S`) carrying a parcel and must navigate an 8-building undirected, unit-cost campus road network (`S, A, B, C, D, E, F, G`) with road `E–G` removed for Variant 3. The agent tracks its location and parcel status (`carrying` vs. `delivered`), moves legally along open roads, and executes the `DELIVER` service action only at the assigned target building (`D`, Library). This initial checkpoint is a Python simulation with unit-cost static roads and a single parcel/target.
 
 ## Files and environment
 
