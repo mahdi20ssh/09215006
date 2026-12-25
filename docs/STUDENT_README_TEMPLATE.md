@@ -1,10 +1,10 @@
-# CS453 AI Project - [chosen title]
+# CS453 AI Project - [IDC]
 
-**Student:** [name and ID; keep the assessment repository private]  
-**GitHub username:** [username]  
-**Project choice:** [Campus Delivery / Cleaning Robot / Library Retrieval]  
-**Assigned variant:** [printed variant, start, target and removed edge]
-
+**Student:** [mahdi 09215006]  
+**GitHub username:** [mahdi20ssh]  
+**Project choice:** [Campus Delivery]  
+**Assigned variant:** {'variant': 3, 'graph': {'S': ['A', 'B'], 'A': ['S', 'C', 'D'], 'B': ['S', 'E'], 'C': ['A', 'F'], 'D': ['A', 'G'], 'E': ['B'], 'F': ['C', 'G'], 'G': ['D', 'F']}, 'start': 'S', 'goal': 'D', 'removed_edge': ('E', 'G')}
+g
 ## Open the notebook
 
 [Open in Colab](https://colab.research.google.com/github/YOUR_USERNAME/cs453-ai-project/blob/master/project.ipynb)
