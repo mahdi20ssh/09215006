@@ -34,20 +34,21 @@ Python 3 / Colab CPU. The required two-week checkpoint uses only Python's standa
 
 | Milestone | Date | Commit link | Evidence |
 |---|---|---|---|
-| Setup | | | Workbook uploaded |
-| Agent and simulator | | | Legal actions and task goal |
-| BFS baseline | | | Working uninformed search and assigned mission |
-| A* search | | | Working informed search and assigned mission |
+| Setup | |1799148815004006639d1d8dad9951ee5873db9a | Workbook uploaded |
+| Agent and simulator | | 3753a1409673164c2ba8f9dd0c94d0dc6d23fd27| Legal actions and task goal |
+| BFS baseline | |24b6d4d2909d12833a5702972c6cb26d4bd245eb | Working uninformed search and assigned mission |
+| A* search | |7e3f841c0522358ba56656747bb51f70b0135a73 | Working informed search and assigned mission |
 
 The final commit link is submitted in Classroom; do not require a commit to contain a link to itself.
 
 ## Search methods
 
-[Identify BFS as uninformed and A* as informed. Explain the supplied heuristic and describe the assigned mission outputs. No separate results table or limitations essay is required.]
+- **BFS (uninformed):** Uses a FIFO queue and a `visited` set without any distance estimate. Because all roads have unit cost `1`, it guarantees the minimum number of moves. On Variant 3, BFS explored `['S', 'A', 'B', 'C', 'D']` and returned the shortest path `['S', 'A', 'D']` (move cost `2`).
+- **A\* (informed):** Uses a priority queue ordered by $f(n) = g(n) + h(n)$, where $g(n)$ is the cost so far and $h(n)$ is the supplied admissible heuristic (shortest-path distance to `D` in the original reference graph before removing `E–G`, with $h(D) = 0$). On Variant 3, A\* explored `['S', 'A', 'D']` directly and returned the optimal path `['S', 'A', 'D']` (move cost `2`).
 
 ## Sources and assistance
 
-[Cite adapted course code, other sources, AI tool/help/verification or none used.]
+Adapted course template (`cs453-ai-project`). Used Gemini to help explain steps, structure the Task 1–2 writeups, draft and debug the Python code for the simulator, BFS, and A*, and verify outputs against the project requirements. All code was run and verified in Google Colab.
 
 ## Phase 2 — Mission data preparation (v2.0)
 
