@@ -5,6 +5,7 @@
 **Project choice:** [Campus Delivery]  
 **Assigned variant:** {'variant': 3, 'graph': {'S': ['A', 'B'], 'A': ['S', 'C', 'D'], 'B': ['S', 'E'], 'C': ['A', 'F'], 'D': ['A', 'G'], 'E': ['B'], 'F': ['C', 'G'], 'G': ['D', 'F']}, 'start': 'S', 'goal': 'D', 'removed_edge': ('E', 'G')}
 g
+**Phase 1 commit:**d740c9e526a49074a417890f7f422b509ba71f7b
 ## Open the notebook
 
 [Open in Colab](https://colab.research.google.com/github/mahdi20ssh/09215006/blob/master/project.ipynb)
